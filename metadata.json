@@ -1,0 +1,7 @@
+{
+  "name": "Compar-IT",
+  "description": "Scanner de code-barres pour le patriotisme économique. Analysez l'actionnariat de vos produits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
