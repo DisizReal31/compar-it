@@ -27,3 +27,4 @@ dist-ssr
 # Environment variables (TRÈS IMPORTANT : Ne jamais commiter .env)
 .env
 .env.*
+!.env.example

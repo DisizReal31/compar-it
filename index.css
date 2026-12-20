@@ -1,6 +1,6 @@
-
-/* On retire les directives @tailwind qui nécessitent un compilateur Node.js */
-/* Le style est désormais géré par le CDN dans index.html */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 body {
   font-family: 'Inter', sans-serif;
@@ -9,5 +9,3 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
-/* Les animations complexes sont gérées dans la config Tailwind du HTML */

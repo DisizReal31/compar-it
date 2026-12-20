@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Compar-IT
 
-# Run and deploy your AI Studio app
+PWA mobile-first dédiée au Score Patriote / Made in France. Scannez un produit pour auditer son capital, son siège, ses usines et trouver des alternatives françaises.
 
-This contains everything you need to run your app locally.
+## Prérequis
 
-View your app in AI Studio: https://ai.studio/apps/drive/1j5U4OfjRzBgOrPSX1h9iarmVYr3ik8sl
+- Node.js 22 ou plus
+- Une clé API Google Gemini
 
-## Run Locally
+## Installation
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+cp .env.example .env.local
+```
 
+Renseignez `GEMINI_API_KEY` dans `.env.local`. Cette clé reste côté serveur : elle n'est jamais injectée dans le bundle client.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Développement
+
+```bash
+npm run dev
+```
+
+Le serveur Vite expose aussi `/api/analyze` en local pour reproduire la fonction serverless.
+
+## Build
+
+```bash
+npm run build
+```
+
+## Déploiement Vercel
+
+1. Importer le dépôt.
+2. Ajouter la variable d'environnement `GEMINI_API_KEY` (Production, Preview et Development).
+3. Déployer. Le front est servi depuis `dist/`, l'analyse Gemini passe uniquement par `/api/analyze`.
